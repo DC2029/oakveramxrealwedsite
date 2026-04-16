@@ -1,0 +1,11 @@
+{
+  "name": "Oakveramx - Carpintería Profesional",
+  "description": "Carpintería artesanal de alta gama especializada en closets, bares y cocinas a medida. Transforma tus espacios con diseños personalizados y acabados de lujo.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-powered design analysis",
+    "Real-time project consultation"
+  ]
+}
